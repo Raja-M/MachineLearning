@@ -1,3 +1,4 @@
+#A class is never used as a global scope
 class MyClass:
     i=1245
     def f(self):
