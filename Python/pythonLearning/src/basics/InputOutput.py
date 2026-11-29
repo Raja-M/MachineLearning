@@ -21,10 +21,15 @@ print(f'my hovercraft is full of {animals!r}.')
 
 x=[1,'simple','list']
 json.dumps(x)
-with open("samplefile","+r") as f:
-    read_data=f.read()#or
+with open(r"C:\projects\git\MachineLearning\Python\pythonLearning\src\basics\samplefile.txt","+r") as f:
+    # read_data=f.read()#or
     read_data=f.readline()#or read single line
-    read_data=f.readlines()#read entire line
+    print(read_data)
+    read_data=f.readlines()#read entire lines
+    print(read_data)
     f.write("this is a test")
     f.tell()
     f.seek(5)
+
+print(f.closed) #if we open the file wihout with statement we have to close the file after using it. otherwise it will cause memory leak and other issues. with statement will automatically close the file after using it.
+    

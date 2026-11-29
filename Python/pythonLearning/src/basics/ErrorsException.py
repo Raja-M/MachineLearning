@@ -22,7 +22,9 @@ for arg in sys.argv[1:]:
         f.close()
 #raise
 try:
-    raise NameError('HiThere')
-except NameError:
+    raise NameError('HiThere', 'This is the error message')
+except NameError as inst:
     print('An exception flew by!')
+    print ( inst.args)
+    print (inst)
     raise
