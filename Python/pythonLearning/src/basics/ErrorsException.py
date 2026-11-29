@@ -28,3 +28,10 @@ except NameError as inst:
     print ( inst.args)
     print (inst)
     raise
+# it is useful to add information after the exception was caught
+try:
+    raise TypeError('bad type')
+except Exception as e:
+    e.add_note('Add some information')
+    e.add_note('Add some more information')
+    raise
